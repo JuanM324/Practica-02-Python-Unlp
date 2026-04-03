@@ -1,1 +1,2 @@
-# Practica-02-Python-Unlp
+# Juan Marco Zapata
+#Legajo: 018733/3
